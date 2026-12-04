@@ -5,7 +5,7 @@ Notes on the bugs I fix: **[blog.carrese.eu](https://blog.carrese.eu)** · work 
 Latest notes:
 
 <!-- BLOG:START -->
-- `2026-12-02` [STM32H7 DMA Buffers in DTCM: Why Transfers Fail and How to Fix the Linker Script](https://blog.carrese.eu/articles/2026-12-02-stm32h7-dma-dtcm-buffers-linker-script/)
-- `2026-12-01` [STM32 UART Reception with DMA and IDLE Line Detection: Variable-Length Data Without Losing Bytes](https://blog.carrese.eu/articles/2026-12-01-stm32-uart-dma-idle-line-variable-length/)
-- `2026-07-06` [STM32 CRC Peripheral: Hardware Checksum for Data Integrity, Bootloader Verification, and Communication](https://blog.carrese.eu/articles/2026-07-06-stm32-crc-peripheral-hardware-checksum/)
+- `2026-12-04` [Cortex-M Unaligned Access Faults: Why a Cast Packed-Struct Parser Crashes on LDRD, and How to Fix It](https://blog.carrese.eu/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/)
+- `2026-12-03` [stm32f4-bare-metal: Ten Register-Level STM32F401 Examples and a USB Console on a Black Pill](https://blog.carrese.eu/articles/2026-12-03-stm32f4-bare-metal-black-pill-usb-cdc/)
+- `2026-12-03` [cortex-m-fault-decoder: From a HardFault Dump to the Cause, and How to Fork It](https://blog.carrese.eu/articles/2026-12-03-cortex-m-fault-decoder-hardfault-tool/)
 <!-- BLOG:END -->
