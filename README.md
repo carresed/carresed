@@ -5,7 +5,7 @@ Notes on the bugs I fix: **[blog.carrese.eu](https://blog.carrese.eu)** · work 
 Latest notes:
 
 <!-- BLOG:START -->
+- `2026-12-10` [How Long Will My IoT Device Run on a Battery? A Method to Estimate It Properly](https://blog.carrese.eu/articles/2026-12-10-estimate-battery-life-iot-device/)
+- `2026-12-10` [STM32F1/F4 I2C BUSY Flag Stuck High: Errata Workaround, SWRST and 9-Clock Bus Recovery](https://blog.carrese.eu/articles/2026-12-10-stm32-i2c-busy-flag-stuck-bus-recovery/)
 - `2026-12-04` [Cortex-M Unaligned Access Faults: Why a Cast Packed-Struct Parser Crashes on LDRD, and How to Fix It](https://blog.carrese.eu/articles/2026-12-04-cortex-m-unaligned-access-ldrd-packed-struct-fault/)
-- `2026-12-03` [stm32f4-bare-metal: Ten Register-Level STM32F401 Examples and a USB Console on a Black Pill](https://blog.carrese.eu/articles/2026-12-03-stm32f4-bare-metal-black-pill-usb-cdc/)
-- `2026-12-03` [cortex-m-fault-decoder: From a HardFault Dump to the Cause, and How to Fork It](https://blog.carrese.eu/articles/2026-12-03-cortex-m-fault-decoder-hardfault-tool/)
 <!-- BLOG:END -->
