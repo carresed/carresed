@@ -5,7 +5,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
-FEED = "https://blog.carrese.eu/feed.xml"
+FEED = "https://carrese.eu/blog/feed.xml"
 N = 3
 START, END = "<!-- BLOG:START -->", "<!-- BLOG:END -->"
 
