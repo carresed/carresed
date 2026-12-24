@@ -5,7 +5,7 @@ Notes on the bugs I fix: **[carrese.eu/blog](https://carrese.eu/blog/)** · work
 Latest notes:
 
 <!-- BLOG:START -->
-- `2026-12-21` [ESP32-C3 SuperMini: USB Port Disappears After Flashing — GPIO18/19, GPIO9 and Recovery](https://carrese.eu/blog/articles/2026-12-21-esp32-c3-usb-port-disappears-after-flashing/)
-- `2026-12-20` [ESP32, S3, C3, C6 or H2? How to Choose the Right ESP32 for a Product](https://carrese.eu/blog/articles/2026-12-20-choosing-esp32-variant-for-a-product/)
-- `2026-12-19` [ESP32-WROOM: Why a Pull-up on GPIO12 (MTDI) Stops the Board from Booting](https://carrese.eu/blog/articles/2026-12-19-esp32-wroom-strapping-pins-gpio12-boot-failure/)
+- `2026-12-24` [From Arduino Prototype to Production Firmware: What Changes and What It Costs You](https://carrese.eu/blog/articles/2026-12-24-arduino-prototype-to-production-firmware/)
+- `2026-12-24` [ESP32 ADC2 Stops Working When Wi-Fi Is On: Which Pins to Use and How to Calibrate the ADC](https://carrese.eu/blog/articles/2026-12-24-esp32-adc2-wifi-timeout-and-adc-calibration/)
+- `2026-12-24` [LoRa, Wi-Fi or BLE for a Battery-Powered Sensor? How to Choose the Radio](https://carrese.eu/blog/articles/2026-12-24-lora-wifi-ble-battery-sensor/)
 <!-- BLOG:END -->
