@@ -5,7 +5,7 @@ Notes on the bugs I fix: **[carrese.eu/blog](https://carrese.eu/blog/)** · work
 Latest notes:
 
 <!-- BLOG:START -->
+- `2026-12-28` [Which Debug Tools Does a Firmware Bench Need? Probe, Logic Analyzer, Scope or Power Profiler](https://carrese.eu/blog/articles/2026-12-28-firmware-debug-tools-bench-probe-logic-analyzer-power-profiler/)
 - `2026-12-27` [ESP-IDF: "Cache Error" During Flash Writes — Making an ESP_INTR_FLAG_IRAM Interrupt Handler Really IRAM-Safe](https://carrese.eu/blog/articles/2026-12-27-esp-idf-cache-error-iram-safe-isr/)
 - `2026-12-26` [How Do You Test Embedded Firmware? What to Automate First and What to Leave on the Bench](https://carrese.eu/blog/articles/2026-12-26-testing-embedded-firmware-what-to-automate-first/)
-- `2026-12-25` [Heltec WiFi LoRa 32 V3: OLED Stays Black — Vext (GPIO36), Reset (GPIO21) and the Right I2C Pins](https://carrese.eu/blog/articles/2026-12-25-heltec-wifi-lora-32-v3-oled-black-vext-reset-i2c/)
 <!-- BLOG:END -->
